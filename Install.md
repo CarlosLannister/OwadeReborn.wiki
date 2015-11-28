@@ -4,7 +4,8 @@ The original development of this project was made on Ubuntu 14.04 and Debian 8 u
 ## Install Debian/Ubuntu Version
 
 ### Requerired 
-For all the librarys required by Python you could use de requeriments.txt file placed in the repository. 
+For all the librarys required by Python you could use de requeriments.txt file placed in the repository.     
+ 
 pip install -r requirements.txt
 
 
