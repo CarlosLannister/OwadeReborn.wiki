@@ -7,6 +7,6 @@ OwadeReborn extract information and crack passwords of Windows Files avoiding th
 OwadeReborn support different evidence files:
 * Single Raw Images
 * Split Raw Images
-* Single VMDK's but not their snapshots. Full VMDK support is available from pyvmdk
+* Single VMDK's but not their snapshots. 
 * Single VHD, full VHD support is available from pyvhd
 * Live disks
