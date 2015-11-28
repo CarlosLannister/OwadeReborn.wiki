@@ -12,22 +12,22 @@ Additionaly to Python modules you will need install:
 Postgresql  
     sudo apt-get install postgresql
 
-DDrescue  
+DDrescue     
 You need ddrescue for the hard drive recuperation part.  
     sudo apt-get install gddrescue
 
-Smartctl  
+Smartctl     
 You need smartctl to get the hard drive serial number.
     sudo apt-get install smartmontools
 
-Mmls  
+Mmls      
 You need mmls to see partition informations.
     sudo apt-get install sleuthkit
 
-Sleuthkit  
+Sleuthkit     
     sudo apt-get install sleuthkit
 
-Libtsk  
+Libtsk      
     sudo apt-get install libtsk-dev
 
 Pytsk3  
