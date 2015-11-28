@@ -12,3 +12,9 @@ From the Analyze section we will select the image and the option Extract files f
 
 If we do not like extract all the information we can deselect the options. 
 
+### Extract Passwords from a Windows 7 dd image
+This process should be launched **after** extract files process.    
+
+We can specify a dictionary in this method. This dictionary will be used for cracking the Windows user passwords. 
+
+If we do not like extract all the information we can deselect the options. 
