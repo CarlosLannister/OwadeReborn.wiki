@@ -9,37 +9,37 @@ pip install -r requirements.txt
 
 
 Additionaly to Python modules you will need install:
-Postgresql
-apt-get install postgresql
+Postgresql  
+    sudo apt-get install postgresql
 
-DDrescue:
-You need ddrescue for the hard drive recuperation part.
-sudo apt-get install gddrescue
+DDrescue  
+You need ddrescue for the hard drive recuperation part.  
+    sudo apt-get install gddrescue
 
-Smartctl:
+Smartctl  
 You need smartctl to get the hard drive serial number.
-sudo apt-get install smartmontools
+    sudo apt-get install smartmontools
 
-Mmls:
+Mmls  
 You need mmls to see partition informations.
-sudo apt-get install sleuthkit
+    sudo apt-get install sleuthkit
 
-Sleuthkit:
-sudo apt-get install sleuthkit
+Sleuthkit  
+    sudo apt-get install sleuthkit
 
-Libtsk:
-sudo apt-get install libtsk-dev
+Libtsk  
+    sudo apt-get install libtsk-dev
 
-Pytsk3:
-sudo pip install pytsk3
+Pytsk3  
+    sudo pip install pytsk3
 
 
 By default OwadeReborn should be placed in /opt folder. 
 If you would like to change de default OwadeReborn you will need to change the variable PROJECT_DIR in owadeRebornDjango/owade/constants.py
 
 ### Optional 
-Pgadmin
-sudo apt-get install pgadmin3
+Pgadmin  
+    sudo apt-get install pgadmin3
 
 
 
