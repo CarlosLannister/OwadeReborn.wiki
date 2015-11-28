@@ -1,1 +1,1 @@
-# ## ### **Welcome to the OwadeReborn wiki!**
+ ### **Welcome to the OwadeReborn wiki!**
