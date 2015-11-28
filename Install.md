@@ -21,10 +21,6 @@ Smartctl
 You need smartctl to get the hard drive serial number.
     sudo apt-get install smartmontools
 
-Mmls      
-You need mmls to see partition informations.
-    sudo apt-get install sleuthkit
-
 Sleuthkit     
     sudo apt-get install sleuthkit
 
