@@ -41,9 +41,9 @@ Pgadmin
 ### Configure
 First of all you will need to specify where the images and files are going to be located.            
 In constants.py we will modify:     
-     EXT_HDRIVE = "/media/lannister/TOSHIBA EXT/storage"
-     IMAGE_DIR = EXT_HDRIVE + "/image"
-     FILE_DIR = EXT_HDRIVE + "/file"
+     EXT_HDRIVE = "/media/lannister/TOSHIBA EXT/storage"     
+     IMAGE_DIR = EXT_HDRIVE + "/image"     
+     FILE_DIR = EXT_HDRIVE + "/file"     
 
 Usually forensic image files need a lot of disk space the disk specify in EXT_HDRIVE will be the disk where all this files are going to be placed.      
 
