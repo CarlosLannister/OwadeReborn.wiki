@@ -39,7 +39,20 @@ Pgadmin
     sudo apt-get install pgadmin3
 
 
+### Configure
+First of all you will need to specify where the images and files are going to be located.   
+In constants.py we will modify:    
+    EXT_HDRIVE = "/media/lannister/TOSHIBA EXT/storage"
+    IMAGE_DIR = EXT_HDRIVE + "/image"
+    FILE_DIR = EXT_HDRIVE + "/file"
 
+Usually forensic image files need a lot of disk space the disk specify in EXT_HDRIVE will be the disk where all this files are going to be placed. 
+
+IMAGE_DIR will be the directory inside the EXT_HDRIVE where the forensic images will be. If you perform a ddrescue from OwadeReborn will placed in this directory. 
+
+If you already have your forensic image you could specify the folder in IMAGE_DIR. 
+
+FILE_DIR will be the directory inside the EXT_HDRIVE where we will save the files extracted from the image.
 
 
 
