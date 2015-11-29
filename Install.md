@@ -11,9 +11,9 @@ pip install -r requirements.txt
 
 Additionaly to Python modules you will need install:
 Postgresql  
-`sudo apt-get install postgresql`
-`sudo -u postgres psql postgres    
-\password postgres`
+`sudo apt-get install postgresql`     
+`sudo -u postgres psql postgres`         
+`\password postgres`      
 
 DDrescue     
 You need ddrescue for the hard drive recuperation part.  
