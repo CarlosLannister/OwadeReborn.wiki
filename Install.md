@@ -28,7 +28,7 @@ Libtsk
 `sudo apt-get install libtsk-dev`
 
 Pytsk3  
-`sudo apt-get install python-dev`
+`sudo apt-get install python-dev`    
 `sudo pip install pytsk3`
 
 By default OwadeReborn should be placed in /opt folder. 
