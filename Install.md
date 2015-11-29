@@ -12,6 +12,8 @@ pip install -r requirements.txt
 Additionaly to Python modules you will need install:
 Postgresql  
 `sudo apt-get install postgresql`
+`sudo -u postgres psql postgres    
+\password postgres`
 
 DDrescue     
 You need ddrescue for the hard drive recuperation part.  
@@ -23,6 +25,10 @@ You need smartctl to get the hard drive serial number.
 
 Sleuthkit     
 `sudo apt-get install sleuthkit`
+
+Swig    
+`sudo apt-get install swig`
+
 
 Libtsk      
 `sudo apt-get install libtsk-dev`
